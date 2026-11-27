@@ -1,0 +1,12 @@
+# Compiled executable
+/mathlang
+/mathlang.exe
+
+# Build directories and intermediate files
+/build/
+/cmake-build-*/
+*.o
+*.obj
+
+# clangd cache
+/.cache/clangd/
