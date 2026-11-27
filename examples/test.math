@@ -1,0 +1,6 @@
+first = 20
+second = 4
+MUL first second
+result = ANS
+PRINT result
+End Input Code

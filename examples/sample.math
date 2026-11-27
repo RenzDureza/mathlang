@@ -1,0 +1,6 @@
+first = 12
+second = 3
+ADD first second
+result = ANS
+PRINT result
+End Input Code
